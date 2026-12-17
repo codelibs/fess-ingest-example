@@ -22,13 +22,10 @@ A Fess Ingester is a plugin that intercepts crawled data and allows you to:
 - Add custom metadata
 - Integrate with third-party APIs
 
-## Download
-
-See [Maven Repository](https://repo1.maven.org/maven2/org/codelibs/fess/fess-ingest-example/).
-
 ## Installation
 
-See [Plugin](https://fess.codelibs.org/15.7/admin/plugin-guide.html) of Administration guide.
+Build the jar with `mvn clean package`, then install it as described in
+[Plugin](https://fess.codelibs.org/15.7/admin/plugin-guide.html) of Administration guide.
 
 ## How to Implement Your Own Ingester
 
